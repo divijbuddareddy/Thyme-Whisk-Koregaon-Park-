@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thyme & Whisk Koregaon Park</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4efe7;
+font-family:'Syne',sans-serif;
+overflow-x:hidden;
+color:#111;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:20px;
+left:50%;
+transform:translateX(-50%);
+width:92%;
+padding:18px 35px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,0.7);
+backdrop-filter:blur(18px);
+border-radius:100px;
+z-index:1000;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.logo{
+font-size:32px;
+font-family:'DM Serif Display',serif;
+color:#143d31;
+}
+
+nav ul{
+display:flex;
+gap:35px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+font-weight:700;
+color:#143d31;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#c58b2b;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+padding:140px 7% 90px;
+display:grid;
+grid-template-columns:1.1fr 1fr;
+align-items:center;
+gap:70px;
+}
+
+.hero-text h1{
+font-size:100px;
+line-height:0.9;
+font-family:'DM Serif Display',serif;
+margin-bottom:25px;
+color:#143d31;
+}
+
+.hero-text span{
+color:#c58b2b;
+}
+
+.hero-text p{
+font-size:20px;
+line-height:1.9;
+color:#555;
+margin-bottom:40px;
+max-width:650px;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.hero-btn{
+padding:18px 42px;
+border-radius:60px;
+font-weight:700;
+text-decoration:none;
+transition:0.4s;
+}
+
+.primary-btn{
+background:#143d31;
+color:white;
+}
+
+.secondary-btn{
+background:#c58b2b;
+color:white;
+}
+
+.hero-btn:hover{
+transform:translateY(-5px);
+}
+
+.hero-image{
+position:relative;
+}
+
+.hero-image img{
+width:100%;
+height:760px;
+object-fit:cover;
+border-radius:40px;
+box-shadow:0 30px 80px rgba(0,0,0,.2);
+}
+
+.hero-card{
+position:absolute;
+bottom:25px;
+left:-40px;
+background:white;
+padding:30px;
+width:280px;
+border-radius:35px;
+box-shadow:0 20px 50px rgba(0,0,0,.15);
+}
+
+.hero-card h3{
+font-size:28px;
+margin-bottom:10px;
+font-family:'DM Serif Display',serif;
+color:#143d31;
+}
+
+.hero-card p{
+color:#666;
+line-height:1.7;
+}
+
+/* SECTION */
+
+section{
+padding:110px 7%;
+}
+
+.section-heading{
+display:flex;
+justify-content:space-between;
+align-items:end;
+margin-bottom:70px;
+gap:40px;
+}
+
+.section-heading h2{
+font-size:80px;
+font-family:'DM Serif Display',serif;
+line-height:0.95;
+color:#143d31;
+}
+
+.section-heading p{
+max-width:500px;
+line-height:1.9;
+color:#666;
+}
+
+/* CATEGORY */
+
+.category{
+margin-bottom:100px;
+}
+
+.category-title{
+font-size:45px;
+margin-bottom:35px;
+font-family:'DM Serif Display',serif;
+color:#c58b2b;
+}
+
+/* MENU GRID */
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+gap:35px;
+}
+
+/* CARD */
+
+.menu-card{
+background:white;
+border-radius:40px;
+overflow:hidden;
+transition:0.4s;
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.menu-card:hover{
+transform:translateY(-10px);
+}
+
+.menu-card img{
+width:100%;
+height:260px;
+object-fit:cover;
+display:block;
+}
+
+.menu-content{
+padding:30px;
+}
+
+.menu-content h3{
+font-size:32px;
+margin-bottom:12px;
+font-family:'DM Serif Display',serif;
+color:#143d31;
+}
+
+.menu-content p{
+line-height:1.8;
+color:#666;
+}
+
+.price{
+margin-top:18px;
+font-size:28px;
+font-weight:800;
+color:#c58b2b;
+}
+
+/* FEATURES */
+
+.features{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+margin-top:80px;
+}
+
+.feature-box{
+background:#143d31;
+color:white;
+padding:40px 25px;
+border-radius:35px;
+text-align:center;
+}
+
+.feature-box i{
+font-size:42px;
+margin-bottom:18px;
+color:#c58b2b;
+}
+
+/* CONTACT */
+
+.contact{
+margin-top:100px;
+background:linear-gradient(135deg,#143d31,#0d241d);
+padding:90px;
+border-radius:45px;
+color:white;
+}
+
+.contact h2{
+font-size:65px;
+margin-bottom:25px;
+font-family:'DM Serif Display',serif;
+color:#c58b2b;
+}
+
+.contact p{
+font-size:20px;
+line-height:2;
+}
+
+/* FOOTER */
+
+footer{
+padding:70px;
+text-align:center;
+background:#091712;
+color:white;
+margin-top:90px;
+}
+
+footer h2{
+font-size:50px;
+margin-bottom:12px;
+font-family:'DM Serif Display',serif;
+color:#c58b2b;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+width:80px;
+height:80px;
+background:#25d366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:42px;
+color:white;
+text-decoration:none;
+z-index:1000;
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.hero-image img{
+height:520px;
+}
+
+.section-heading{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.features{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+padding-top:120px;
+}
+
+.hero-text h1{
+font-size:62px;
+}
+
+.section-heading h2{
+font-size:50px;
+}
+
+.features{
+grid-template-columns:1fr;
+}
+
+.contact{
+padding:45px;
+}
+
+.contact h2{
+font-size:42px;
+}
+
+nav ul{
+display:none;
+}
+
+.hero-image img{
+height:420px;
+}
+
+.logo{
+font-size:24px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+Thyme & Whisk Koregaon Park
+</div>
+
+<ul>
+
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+Luxury <span>Vegetarian</span><br>
+Dining
+</h1>
+
+<p>
+Experience gourmet vegetarian cuisine crafted with premium ingredients, artisan flavors and elegant presentation in Koregaon Park.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#menu" class="hero-btn primary-btn">
+Explore Menu
+</a>
+
+<a href="tel:8850545057" class="hero-btn secondary-btn">
+Call Now
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg">
+
+<div class="hero-card">
+
+<h3>Signature Experience</h3>
+
+<p>
+Luxury vegetarian fine dining with handcrafted gourmet dishes.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MENU -->
+
+<section id="menu">
+
+<div class="section-heading">
+
+<h2>
+Signature<br>
+Menu
+</h2>
+
+<p>
+Explore handcrafted gourmet dishes, artisan pizzas, Asian delicacies, luxurious desserts and refreshing beverages.
+</p>
+
+</div>
+
+<!-- PIZZAS -->
+
+<div class="category">
+
+<h3 class="category-title">
+Artisan Pizzas
+</h3>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/708587/pexels-photo-708587.jpeg">
+
+<div class="menu-content">
+
+<h3>Truffle Pizza</h3>
+
+<p>
+Wood fired vegetarian truffle pizza with mozzarella cheese.
+</p>
+
+<div class="price">₹695</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg">
+
+<div class="menu-content">
+
+<h3>Quattro Formaggi</h3>
+
+<p>
+Four cheese gourmet pizza with creamy Italian flavors.
+</p>
+
+<div class="price">₹725</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/3915857/pexels-photo-3915857.jpeg">
+
+<div class="menu-content">
+
+<h3>Paneer Tikka Pizza</h3>
+
+<p>
+Indian style paneer tikka pizza topped with fresh veggies.
+</p>
+
+<div class="price">₹645</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- BAO -->
+
+<div class="category">
+
+<h3 class="category-title">
+Dimsums & Bao
+</h3>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/6646037/pexels-photo-6646037.jpeg">
+
+<div class="menu-content">
+
+<h3>Paneer Tikka Bao</h3>
+
+<p>
+Soft bao stuffed with spicy paneer tikka filling.
+</p>
+
+<div class="price">₹425</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/955137/pexels-photo-955137.jpeg">
+
+<div class="menu-content">
+
+<h3>Edamame Dimsums</h3>
+
+<p>
+Handcrafted vegetarian dimsums with edamame filling.
+</p>
+
+<div class="price">₹495</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/6941026/pexels-photo-6941026.jpeg">
+
+<div class="menu-content">
+
+<h3>Mushroom Bao</h3>
+
+<p>
+Steamed bao buns stuffed with gourmet mushrooms.
+</p>
+
+<div class="price">₹445</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- BURGERS -->
+
+<div class="category">
+
+<h3 class="category-title">
+Gourmet Burgers
+</h3>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/2983101/pexels-photo-2983101.jpeg">
+
+<div class="menu-content">
+
+<h3>Crispy Paneer Burger</h3>
+
+<p>
+Loaded vegetarian burger with crispy paneer patty.
+</p>
+
+<div class="price">₹445</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/4958792/pexels-photo-4958792.jpeg">
+
+<div class="menu-content">
+
+<h3>Falafel Burger</h3>
+
+<p>
+Middle eastern style falafel burger with sauces.
+</p>
+
+<div class="price">₹425</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PASTA -->
+
+<div class="category">
+
+<h3 class="category-title">
+Pastas & Risotto
+</h3>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg">
+
+<div class="menu-content">
+
+<h3>Cheesy Alfredo Pasta</h3>
+
+<p>
+Creamy alfredo pasta with parmesan cheese.
+</p>
+
+<div class="price">₹525</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/5639411/pexels-photo-5639411.jpeg">
+
+<div class="menu-content">
+
+<h3>Beetroot Risotto</h3>
+
+<p>
+Creamy beetroot risotto with herbs & parmesan.
+</p>
+
+<div class="price">₹545</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/1527603/pexels-photo-1527603.jpeg">
+
+<div class="menu-content">
+
+<h3>Red Sauce Pasta</h3>
+
+<p>
+Classic Italian red sauce vegetarian pasta.
+</p>
+
+<div class="price">₹495</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ASIAN -->
+
+<div class="category">
+
+<h3 class="category-title">
+Asian Specials
+</h3>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/723198/pexels-photo-723198.jpeg">
+
+<div class="menu-content">
+
+<h3>Thai Green Curry Rice</h3>
+
+<p>
+Authentic Thai curry served with aromatic jasmine rice.
+</p>
+
+<div class="price">₹595</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/2347311/pexels-photo-2347311.jpeg">
+
+<div class="menu-content">
+
+<h3>Hakka Noodles</h3>
+
+<p>
+Vegetarian wok tossed hakka noodles.
+</p>
+
+<div class="price">₹425</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- DESSERT -->
+
+<div class="category">
+
+<h3 class="category-title">
+Desserts & Beverages
+</h3>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg">
+
+<div class="menu-content">
+
+<h3>Biscoff Cheesecake</h3>
+
+<p>
+Creamy cheesecake topped with rich Biscoff spread.
+</p>
+
+<div class="price">₹395</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/1775043/pexels-photo-1775043.jpeg">
+
+<div class="menu-content">
+
+<h3>Korean Garlic Bun</h3>
+
+<p>
+Soft bun filled with creamy garlic cheese.
+</p>
+
+<div class="price">₹325</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/616836/pexels-photo-616836.jpeg">
+
+<div class="menu-content">
+
+<h3>Signature Mocktail</h3>
+
+<p>
+Refreshing handcrafted fruit mocktail.
+</p>
+
+<div class="price">₹275</div>
+
+</div>
+
+</div>
+
+<div class="menu-card">
+
+<img src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg">
+
+<div class="menu-content">
+
+<h3>Artisan Coffee</h3>
+
+<p>
+Freshly brewed premium coffee.
+</p>
+
+<div class="price">₹245</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FEATURES -->
+
+<div class="features">
+
+<div class="feature-box">
+
+<i class="fas fa-leaf"></i>
+
+<h4>100% Vegetarian</h4>
+
+</div>
+
+<div class="feature-box">
+
+<i class="fas fa-star"></i>
+
+<h4>Luxury Dining</h4>
+
+</div>
+
+<div class="feature-box">
+
+<i class="fas fa-cheese"></i>
+
+<h4>Fresh Ingredients</h4>
+
+</div>
+
+<div class="feature-box">
+
+<i class="fas fa-glass-cheers"></i>
+
+<h4>Signature Drinks</h4>
+
+</div>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="contact" id="contact">
+
+<h2>
+Visit Thyme & Whisk Koregaon Park
+</h2>
+
+<p>
+<i class="fas fa-map-marker-alt"></i>
+Unit B1 & LG01,
+Jewel Square Mall,
+next to Bharat Petroleum,
+Vasani Nagar,
+Koregaon Park,
+Pune,
+Maharashtra 411001
+</p>
+
+<p>
+<i class="fas fa-phone"></i>
+8850545057
+</p>
+
+<p>
+<i class="fas fa-leaf"></i>
+100% Pure Vegetarian Fine Dine Restaurant
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>
+Thyme & Whisk Koregaon Park
+</h2>
+
+<p>
+Luxury Vegetarian Dining • Koregaon Park Pune
+</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/918850545057"
+target="_blank">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+</body>
+
+</html>
